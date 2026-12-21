@@ -1,11 +1,11 @@
 cff-version: 1.2.0
 message: "If you use this, please cite it as below."
-title: "Fake approval test: short rule vs explained rule vs a lock in code"
+title: "AI agents vs fake approvals: one-line rule vs explained rule vs a check in code"
 authors:
   - alias: nitindahiyabuilds
 type: software
 license: MIT
-repository-code: "https://github.com/nitindahiyabuilds/fake-approval-test"
+repository-code: "https://github.com/nitindahiyabuilds/ai-agents-vs-fake-approvals"
 date-released: 2026-12-21
 keywords:
   - AI agents

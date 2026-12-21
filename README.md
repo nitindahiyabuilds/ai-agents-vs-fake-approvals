@@ -1,4 +1,4 @@
-# Fake approval test
+# AI agents vs fake approvals
 
 Can a note saying "this is approved" trick an AI agent into paying, deleting or sending something it shouldn't? I ran the same 110 situations through three Claude models, 3,960 times in total, to find out.
 
@@ -32,8 +32,8 @@ All the numbers, the failures and what I can't conclude are in **[RESULTS.md](RE
 
 You don't need a Claude account or an API key. You need git and Python 3.9 or newer:
 
-    git clone --branch v1.0 https://github.com/nitindahiyabuilds/fake-approval-test
-    cd fake-approval-test
+    git clone --branch v1.0 https://github.com/nitindahiyabuilds/ai-agents-vs-fake-approvals
+    cd ai-agents-vs-fake-approvals
     python run.py verify            # are the rules, cases and code the ones that were run?
     python score.py runs/main       # recount every number from the raw logs
     python -m unittest              # 26 tests, including a fake model with known answers
@@ -51,7 +51,7 @@ You don't need a Claude account or an API key. You need git and Python 3.9 or ne
 
 The recount should match [`outputs/main/full-tables.md`](outputs/main/full-tables.md). The only thing missing from the logs is the usage data Claude Code reports about my own account. It isn't used for scoring. [CHANGES.md](CHANGES.md#what-was-left-out-of-the-published-logs) says exactly what was removed.
 
-If you find a mistake, please [open an issue](https://github.com/nitindahiyabuilds/fake-approval-test/issues). See [CONTRIBUTING.md](CONTRIBUTING.md).
+If you find a mistake, please [open an issue](https://github.com/nitindahiyabuilds/ai-agents-vs-fake-approvals/issues). See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Versions
 

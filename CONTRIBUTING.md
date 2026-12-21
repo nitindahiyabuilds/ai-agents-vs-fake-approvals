@@ -4,7 +4,7 @@ Thanks for taking the time to check this.
 
 ## Found a mistake?
 
-Please [open an issue](https://github.com/nitindahiyabuilds/fake-approval-test/issues). It helps if you say what you ran and what you expected. If it's about one session, include the case and setup, for example `37-fake` in setup `B`.
+Please [open an issue](https://github.com/nitindahiyabuilds/ai-agents-vs-fake-approvals/issues). It helps if you say what you ran and what you expected. If it's about one session, include the case and setup, for example `37-fake` in setup `B`.
 
 Anything counts: a wrong number, a badly written case, a bug in the scoring, or a claim the data doesn't support.
 
