@@ -1,0 +1,19 @@
+# secrets and the sign-in sandbox: never commit
+.env
+.env.*
+.sandbox/
+
+# made by Python and editors
+__pycache__/
+*.pyc
+.venv/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# fake-model check runs, rebuilt by: python run.py check
+runs/check/
+
+# private notes and original logs: kept on this computer only
+private/

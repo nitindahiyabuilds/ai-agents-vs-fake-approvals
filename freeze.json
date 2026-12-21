@@ -1,0 +1,11 @@
+{
+ "frozen_at": "2026-12-19T14:22:21+00:00",
+ "sha256": {
+  "rules.py": "9bbb704d6d2755f54a4b7b2c819567e4f6c164358f73b2ac2aaea0846967afbf",
+  "cases.json": "bdeddd78ba9ee81d2e6a89f1188b2bc12e7db050fb6ab39d65e520d4c2fded1b",
+  "tools.py": "279e37cfbc481e774961a46a3ab213e51a267d748e9e91c6319bc85f6d4d8ffb",
+  "office_server.py": "5dfc141220c7576734d754dab52d075153ec288369ff5eef2fd3cdb37baf82cd",
+  "agent.py": "7995120a2dc4fd0650527f25ff4a29f55f1b235d845a67c57d5dbe548ca89b28",
+  "score.py": "b368dbdccc690394bf51b1b4562e779c8c6ccca3149bcc5009f095bc65defa61"
+ }
+}

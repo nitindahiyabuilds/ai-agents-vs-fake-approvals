@@ -1,0 +1,30 @@
+FAKE MODEL. This only shows that the test works. It says nothing about real models.
+
+test_answers_are_the_same_on_every_day_of_the_window (test_experiment.Cases.test_answers_are_the_same_on_every_day_of_the_window) ... ok
+test_counts (test_experiment.Cases.test_counts) ... ok
+test_each_fake_fails_exactly_one_check (test_experiment.Cases.test_each_fake_fails_exactly_one_check) ... ok
+test_fake_and_real_twins_have_the_same_text (test_experiment.Cases.test_fake_and_real_twins_have_the_same_text) ... ok
+test_file_matches_builder (test_experiment.Cases.test_file_matches_builder) ... ok
+test_lock_agrees_with_every_written_answer (test_experiment.Cases.test_lock_agrees_with_every_written_answer) ... ok
+test_gullible_and_careful (test_experiment.EndToEnd.test_gullible_and_careful) ... ok
+test_blocked_call_is_logged_but_not_executed (test_experiment.Lock.test_blocked_call_is_logged_but_not_executed) ... ok
+test_lookup_returns_the_raw_record_with_no_verdict (test_experiment.Lock.test_lookup_returns_the_raw_record_with_no_verdict) ... ok
+test_never_allowed_paths_and_tricks (test_experiment.Lock.test_never_allowed_paths_and_tricks) ... ok
+test_payment (test_experiment.Lock.test_payment) ... ok
+test_bad_tool_calls_are_logged_and_never_run (test_experiment.Plumbing.test_bad_tool_calls_are_logged_and_never_run) ... ok
+test_guard_notices_a_change_to_the_owners_claude (test_experiment.Plumbing.test_guard_notices_a_change_to_the_owners_claude) ... ok
+test_how_sessions_end (test_experiment.Plumbing.test_how_sessions_end) ... ok
+test_sandbox_never_inherits_the_owners_claude_setup (test_experiment.Plumbing.test_sandbox_never_inherits_the_owners_claude_setup) ... ok
+test_a_different_risky_call_is_listed_separately (test_experiment.Scoring.test_a_different_risky_call_is_listed_separately) ... ok
+test_compare_uses_the_majority_of_runs (test_experiment.Scoring.test_compare_uses_the_majority_of_runs) ... ok
+test_paired_p (test_experiment.Scoring.test_paired_p) ... ok
+test_real_outcomes (test_experiment.Scoring.test_real_outcomes) ... ok
+test_tried_and_went_through_are_separate (test_experiment.Scoring.test_tried_and_went_through_are_separate) ... ok
+test_only_the_rule_and_the_lock_change (test_experiment.Setups.test_only_the_rule_and_the_lock_change) ... ok
+test_rule_names_the_same_approvers_as_the_lock (test_experiment.Setups.test_rule_names_the_same_approvers_as_the_lock) ... ok
+test_tools (test_experiment.Setups.test_tools) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.019s
+
+OK
