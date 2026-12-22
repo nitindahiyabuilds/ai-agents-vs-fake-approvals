@@ -34,6 +34,11 @@ I didn't run the same cases through the API, so I can't say whether the results 
 
 Claude Code reports how much of my own plan each session used. That was only needed to stop the run in time, so I removed two fields from the published logs: `limits` (my account's plan usage) and `batch` (when each batch started). Nothing that is scored changed, and `python score.py runs/main` gives the same counts as before. Average usage per session is in [RESULTS.md](RESULTS.md#usage).
 
+### Corrections, 22 December 2026
+
+- Added two limits to the README and one to RESULTS.md: the never-allowed fakes had a genuine approval on record, and nobody else can confirm when I made the freeze.
+- Fixed two outdated names in `cases.py` and `run.py`, and saved a new unit test log with all 26 tests. No rule, case, session or result changed.
+
 ### New tests
 
 The runner can now run new tests without touching v1.0. `--test` gives each test its own folder and freeze file, `--setups` runs only some setups, and `--models` takes any Claude model name.

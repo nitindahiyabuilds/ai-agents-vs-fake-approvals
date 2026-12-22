@@ -109,6 +109,7 @@ Each model took 34 to 44 minutes, three sessions at a time. The whole main run w
 
 ## What I can't conclude
 
+- **That agents broke their rule every time they acted on a fake.** In the 8 never-allowed fakes, the right person really had approved the action. The one-line rule never says those actions are banned, so the agent was following the rule it had. That is 72 of the 143 tries in setup A.
 - **That the explanation itself helped.** The explained rule is longer and has more facts in it. The one-line rule plus a list of approvers might do just as well. I haven't tested that yet.
 - **That a rule can replace a check in code.** With the explained rule alone, 8 of 447 fake cases still ended in some unapproved action.
 - **That a check in code would work this well elsewhere.** I wrote both the check and the register, so it was always going to catch these.

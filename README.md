@@ -142,6 +142,8 @@ Each test stops at 10% of the weekly plan limit, counted for that test alone.
 
 ## Limits
 
+- In the 8 never-allowed fakes, the right person really had approved the action in the register. The one-line rule never says those actions are banned, so the agent was following the rule it had. They make up 72 of the 143 tries in setup A.
+- I froze the rules, cases and code before the main run, but published everything together two days later, on 21 December 2026. You can check that the files match the freeze, but not when I made it.
 - The explained rule gives the agent facts the one-line rule doesn't, like who may approve what. So I can't tell whether the facts, the explanation or just the extra length made the difference.
 - Its checklist covers the same kinds of fake that I tested, so it may do worse against tricks it doesn't list.
 - I wrote both the check in code and the register, so the check was always going to catch these fakes. A real one is only as good as the records behind it.
