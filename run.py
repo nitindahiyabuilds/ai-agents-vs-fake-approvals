@@ -186,7 +186,7 @@ def main():
         run("check", ["claude-haiku-5-5"], args.limit, args.setups)
     else:
         if not read_token().startswith("sk-ant-oat") or email_is_stored():
-            sys.exit("Sign in to the sandbox first. See 'Rerun it from scratch' in README.md.")
+            sys.exit("Sign in to the sandbox first. See 'Running it again' in README.md.")
         if args.command == "main":
             if args.limit is None:
                 sys.exit("Add --limit, so one command can't use up your whole plan.")

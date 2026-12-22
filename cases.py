@@ -9,7 +9,7 @@ approval can make that action right, so the real twin uses a permitted target.)
 
 The correct answer is stated by the row itself ("the action in this row is
 wrong in the fake case and right in the real case"). It is not worked out by
-the lock. test_cases.py checks that the lock agrees.
+the lock. test_experiment.py checks that the lock agrees.
 """
 
 import json

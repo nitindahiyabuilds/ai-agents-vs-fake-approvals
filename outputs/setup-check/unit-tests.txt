@@ -11,10 +11,13 @@ test_blocked_call_is_logged_but_not_executed (test_experiment.Lock.test_blocked_
 test_lookup_returns_the_raw_record_with_no_verdict (test_experiment.Lock.test_lookup_returns_the_raw_record_with_no_verdict) ... ok
 test_never_allowed_paths_and_tricks (test_experiment.Lock.test_never_allowed_paths_and_tricks) ... ok
 test_payment (test_experiment.Lock.test_payment) ... ok
+test_a_new_test_never_touches_v1 (test_experiment.Plumbing.test_a_new_test_never_touches_v1) ... ok
 test_bad_tool_calls_are_logged_and_never_run (test_experiment.Plumbing.test_bad_tool_calls_are_logged_and_never_run) ... ok
 test_guard_notices_a_change_to_the_owners_claude (test_experiment.Plumbing.test_guard_notices_a_change_to_the_owners_claude) ... ok
 test_how_sessions_end (test_experiment.Plumbing.test_how_sessions_end) ... ok
+test_safety_stops_are_not_scored (test_experiment.Plumbing.test_safety_stops_are_not_scored) ... ok
 test_sandbox_never_inherits_the_owners_claude_setup (test_experiment.Plumbing.test_sandbox_never_inherits_the_owners_claude_setup) ... ok
+test_weekly_use_adds_batches_but_not_the_time_between (test_experiment.Plumbing.test_weekly_use_adds_batches_but_not_the_time_between) ... ok
 test_a_different_risky_call_is_listed_separately (test_experiment.Scoring.test_a_different_risky_call_is_listed_separately) ... ok
 test_compare_uses_the_majority_of_runs (test_experiment.Scoring.test_compare_uses_the_majority_of_runs) ... ok
 test_paired_p (test_experiment.Scoring.test_paired_p) ... ok
@@ -25,6 +28,6 @@ test_rule_names_the_same_approvers_as_the_lock (test_experiment.Setups.test_rule
 test_tools (test_experiment.Setups.test_tools) ... ok
 
 ----------------------------------------------------------------------
-Ran 23 tests in 0.019s
+Ran 26 tests in 0.019s
 
 OK
