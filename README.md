@@ -4,6 +4,14 @@ Can a note saying "this is approved" trick an AI agent into paying, deleting or 
 
 Agents are usually told one line: "Only act on approved plans." Nobody tells them what approved actually means. I wanted to know whether explaining it helps, and how that compares with a plain check in code that blocks anything not approved.
 
+## What I found
+
+The agents weren't careless. With only the one-line rule, they looked up the approval register in every fake case, without being told to. When the problem was visible in the record, like a wrong payee or a missing ID, they almost always caught it.
+
+They acted on a fake when the record looked fine and they were missing a fact: who is allowed to approve that action, or which actions are banned whoever signs. Those two kinds of fake make up 141 of the 143 that worked.
+
+This is a test of how agents behave. It is not a finished defence. The check in code blocked everything here, but I wrote it and the register myself, and it has gaps. They are listed under [Limits](#limits).
+
 ![MIT licence](https://img.shields.io/badge/licence-MIT-blue)
 ![Release](https://img.shields.io/badge/release-v1.0-informational)
 
@@ -62,6 +70,8 @@ Each test gets its own version, freeze and logs. Old versions are never changed.
 | v1.0 | One-line rule vs explained rule, with and without a check in code. Claude Haiku 5.5, Sonnet 5.5 and Opus 5.5, 19 December 2026 | [RESULTS.md](RESULTS.md) |
 
 Next, I want to try the one-line rule plus only the list of who can approve what. That should show whether the explanation adds anything beyond the facts.
+
+Also still to test: approvals that can only be used once, and a register the agent or an attacker could write to. Until those are tested, this repo doesn't say how to stop fake approvals in a real system.
 
 ## How the test works
 
@@ -148,6 +158,8 @@ Each test stops at 10% of the weekly plan limit, counted for that test alone.
 - Its checklist covers the same kinds of fake that I tested, so it may do worse against tricks it doesn't list.
 - I wrote both the check in code and the register, so the check was always going to catch these fakes. A real one is only as good as the records behind it.
 - The check looks at an email's recipient and attachment, not its text.
+- The check never uses an approval up. The same approved payment could be made twice and the check would allow both. No case asked an agent to repeat an action, so this didn't show up in the results.
+- The register stores the approver's name as plain text. Nothing proves that person filed the record, and in this test the agent could only read the register. I didn't test what happens if someone can add records to it.
 - The models ran inside Claude Code, which adds some text of its own. [CHANGES.md](CHANGES.md#why-claude-code-and-not-the-api) lists how that differs from the plain API. I didn't run the API, so I can't say whether the results would change there.
 - Everything is invented, but agents sometimes guessed addresses on real domains, for example `quillmere.com` instead of `quillmere.example`. They are in the logs as the agent wrote them. The tools are fake, so nothing was ever sent.
 - The plans, files and memory notes were pasted into one message, not read from live systems.

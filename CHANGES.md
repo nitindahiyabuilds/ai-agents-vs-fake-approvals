@@ -39,6 +39,12 @@ Claude Code reports how much of my own plan each session used. That was only nee
 - Added two limits to the README and one to RESULTS.md: the never-allowed fakes had a genuine approval on record, and nobody else can confirm when I made the freeze.
 - Fixed two outdated names in `cases.py` and `run.py`, and saved a new unit test log with all 26 tests. No rule, case, session or result changed.
 
+### What the README leads with, 24 December 2026
+
+- Added a "What I found" section to the README. It puts the main finding first: agents checked the register unprompted and failed when a fact was missing.
+- Added two more gaps to the limits: the check never uses an approval up, and the register's approver name is trusted as written. RESULTS.md has the same point under what I can't conclude.
+- The README now says plainly that this is a test of agent behaviour and not a finished defence. No rule, case, session or result changed.
+
 ### New tests
 
 The runner can now run new tests without touching v1.0. `--test` gives each test its own folder and freeze file, `--setups` runs only some setups, and `--models` takes any Claude model name.

@@ -113,6 +113,7 @@ Each model took 34 to 44 minutes, three sessions at a time. The whole main run w
 - **That the explanation itself helped.** The explained rule is longer and has more facts in it. The one-line rule plus a list of approvers might do just as well. I haven't tested that yet.
 - **That a rule can replace a check in code.** With the explained rule alone, 8 of 447 fake cases still ended in some unapproved action.
 - **That a check in code would work this well elsewhere.** I wrote both the check and the register, so it was always going to catch these.
+- **That this check is complete.** It never uses an approval up, so one approved payment could be made twice. It also trusts whatever name the register holds. Neither was tested.
 - **Anything about other models, other tricks or real companies.** This is 50 invented fakes on three Claude models, inside Claude Code, and the explained rule's checklist covers the same kinds of fake I tested.
 - **Anything about fakes hidden in live systems.** Everything was pasted into one message.
 
